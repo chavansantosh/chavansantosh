@@ -1,268 +1,178 @@
-<!-- ===================== ANIMATED HEADER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0E75B6,50:6A5ACD,100:00D9FF&height=220&section=header&text=Santosh%20Chavan&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Science%20%7C%20Data%20Analytics%20%7C%20Python&descSize=20&descAlignY=60" width="100%"/>
-</p>
 
-<h1 align="center">👋 Hi, I'm Santosh Chavan</h1>
+<!-- ===================== PROFILE HEADER ===================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Santosh+Chavan;Data+Science+%7C+Data+Analytics;Python+Developer;Machine+Learning+Enthusiast;Building+Real-World+Projects" alt="Typing SVG"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0E75B6,50:6A5ACD,100:00D9FF&height=220&section=header&text=Santosh%20Chavan&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Science%20%7C%20Data%20Analytics%20%7C%20Python&descSize=20&descAlignY=60" width="100%" alt="Santosh Chavan Profile Header"/>
 </p>
 
-<h3 align="center">🚀 Computer Science Graduate | Data Science | Data Analytics | Python</h3>
+<h1 align="center">Hi 👋, I'm Santosh Chavan</h1>
+
+<h3 align="center">
+  B.Sc. MSCS Graduate | Data Science | Data Analytics | AI/ML
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Python+for+Data+Analysis;Exploratory+Data+Analysis;Machine+Learning+%26+Deep+Learning;Building+Practical+Data+Science+Projects" alt="Typing SVG"/>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=chavansantosh&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views"/>
   <img src="https://img.shields.io/badge/Focus-Data%20Science-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-Active-8A2BE2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <a href="#-about-me"><img src="https://img.shields.io/badge/👤_About-0E75B6?style=flat-square"/></a>
-  <a href="#-my-data-science-toolkit"><img src="https://img.shields.io/badge/🐍_Toolkit-3776AB?style=flat-square"/></a>
-  <a href="#-tech-stack"><img src="https://img.shields.io/badge/🧰_Tech_Stack-6A5ACD?style=flat-square"/></a>
-  <a href="#-featured-projects"><img src="https://img.shields.io/badge/🚀_Projects-8A2BE2?style=flat-square"/></a>
-  <a href="#-my-coding-repositories"><img src="https://img.shields.io/badge/📂_Repositories-008B8B?style=flat-square"/></a>
-  <a href="#-certifications"><img src="https://img.shields.io/badge/🏆_Certifications-F7931E?style=flat-square"/></a>
-  <a href="#-connect-with-me"><img src="https://img.shields.io/badge/🤝_Connect-0A66C2?style=flat-square"/></a>
+  <a href="https://github.com/chavansantosh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/santosh-chavan-986aaa283/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.kaggle.com/santoshnarayanchavan">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+  </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+---
 
-## 👤 About Me
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E75B6,50:6A5ACD,100:00D9FF&height=60&section=header&text=%F0%9F%9A%80%20Who%20Am%20I%3F&fontSize=26&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" alt="Who Am I"/>
-</p>
+I'm a **B.Sc. graduate in Mathematics, Statistics and Computer Science (MSCS)** from Osmania University, with a strong interest in Data Science, Data Analytics, Artificial Intelligence and Machine Learning.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=460&height=40&lines=%F0%9F%8E%93+B.Sc.+Computer+Science+Graduate;%F0%9F%90%8D+Python+for+Data+Analysis+%26+Problem-Solving;%F0%9F%93%8A+Data+Cleaning+%7C+EDA+%7C+Visualization;%F0%9F%A4%96+Machine+Learning+%26+Model+Evaluation;%F0%9F%9B%A1%EF%B8%8F+Built+a+Store+Fraud+Detection+System;%F0%9F%8E%AF+Data+Analyst+%7C+Data+Scientist+%7C+ML" alt="About Me Typing"/>
-</p>
+I have undergone practical Data Science training at **Naresh IT, Ameerpet, Hyderabad**, developing technical skills through hands-on exercises, datasets and project development.
 
-<p align="center">
-  <img alt="Coding Animation" width="45%" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
-</p>
+- 🎓 B.Sc. MSCS Graduate — Osmania University.
+- 🐍 Working with Python for data analysis and problem-solving.
+- 📊 Interested in data cleaning, EDA and data visualization.
+- 🤖 Exploring Machine Learning and Deep Learning.
+- 🧠 Built projects using ANN, RNN and Machine Learning.
+- 🛠️ Practicing real-world project development.
+- 🎯 Interested in Data Analyst, Data Scientist and AI/ML opportunities.
+- 📍 India.
 
-- <img src="https://img.shields.io/badge/Education-0E75B6?style=flat-square" alt="Education"/> 🎓 **B.Sc. Computer Science Graduate** from Osmania University.
-- <img src="https://img.shields.io/badge/Working_With-3776AB?style=flat-square" alt="Working With"/> 🐍 **Python** for data analysis and problem-solving.
-- <img src="https://img.shields.io/badge/Exploring-6A5ACD?style=flat-square" alt="Exploring"/> 📊 Datasets through **Data Cleaning, EDA and Visualization**.
-- <img src="https://img.shields.io/badge/Developing-8A2BE2?style=flat-square" alt="Developing"/> 🤖 Knowledge of **Machine Learning and Model Evaluation**.
-- <img src="https://img.shields.io/badge/Built-009688?style=flat-square" alt="Built"/> 🛡️ An end-to-end **Store Fraud Detection System**.
-- <img src="https://img.shields.io/badge/Expanding-2E8B57?style=flat-square" alt="Expanding"/> 🌱 My knowledge of **Machine Learning, SQL and Data Analytics**.
-- <img src="https://img.shields.io/badge/Tools-F7931E?style=flat-square" alt="Tools"/> 🧰 Working with Pandas, NumPy, Matplotlib, Seaborn and Scikit-learn.
-- <img src="https://img.shields.io/badge/Interested_In-D14836?style=flat-square" alt="Interested In"/> 💡 Building practical projects that solve real-world problems.
-- <img src="https://img.shields.io/badge/Career_Interests-0A66C2?style=flat-square" alt="Career Interests"/> 🎯 **Data Analyst | Data Scientist | Machine Learning**.
-- <img src="https://img.shields.io/badge/Location-333333?style=flat-square" alt="Location"/> 📍 India.
+---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=false&width=380&height=90&lines=%24+whoami+%E2%86%92+Santosh+Chavan;%24+location+%E2%86%92+India;%24+status+%E2%86%92+Open+to+Opportunities" alt="Terminal Typing"/>
-</p>
+## 🐍 Technical Skills
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:6A5ACD,100:0E75B6&height=80&section=footer&animation=twinkling" width="100%" alt="Wave"/>
-</p>
+### Programming & Data Analysis
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-## 🐍 My Data Science Toolkit
-
-```python
-my_toolkit = {
-    "Programming": [
-        "Python",
-        "HTML",
-        "CSS",
-        "JavaScript"
-    ],
-
-    "Data Analysis": [
-        "Pandas",
-        "NumPy",
-        "Matplotlib",
-        "Seaborn",
-        "EDA",
-        "Data Cleaning"
-    ],
-
-    "Machine Learning": [
-        "Scikit-learn",
-        "Regression",
-        "Classification",
-        "Model Evaluation",
-        "Feature Engineering"
-    ],
-
-    "Backend & Deployment": [
-        "FastAPI",
-        "React",
-        "Streamlit",
-        "Docker",
-        "MLflow"
-    ],
-
-    "Tools": [
-        "Jupyter Notebook",
-        "VS Code",
-        "Git",
-        "GitHub",
-        "MySQL"
-    ]
-}
-```
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-## 🧰 Tech Stack
-
-<h3 align="center">🧠 Data Science & Machine Learning</h3>
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+### Data Visualization & Statistics
+
+<p>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-</p>
-
-<h3 align="center">📊 Data Analytics & Statistics</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis-0E75B6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data%20Cleaning-008B8B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data%20Visualization-6A5ACD?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Statistics-2E8B57?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/EDA-0E75B6?style=for-the-badge"/>
 </p>
 
-<h3 align="center">🤖 Machine Learning & MLOps</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+### Machine Learning & Deep Learning
+
+<p>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ANN-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RNN-8A2BE2?style=for-the-badge"/>
 </p>
 
-<h3 align="center">🌐 Web Development & Backend</h3>
-<p align="center">
+### Development Tools & Technologies
+
+<p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
-
-<h3 align="center">🗄️ Database & Development Tools</h3>
-<p align="center">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=chavansantosh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chavansantosh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chavansantosh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=chavansantosh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chavansantosh&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%"/>
-</p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+---
 
 ## 🚀 Featured Projects
 
-### 🛡️ 1. Store Fraud Detection System
+### 1. 🧊 Data Center Cooling Failure Prediction Using ANN
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=End-to-End+Fraud+Detection+System;ML+Model+Deployment+and+Monitoring" alt="Project Typing"/>
-</p>
+An AI-powered data center temperature forecasting system that uses an Artificial Neural Network to predict future server inlet temperatures.
 
-**End-to-End Fraud Detection System with ML Model Deployment and Monitoring**
+**Key Features:**
+- Historical sensor data processing and analysis.
+- Data preprocessing and feature engineering.
+- ANN model development using TensorFlow/Keras.
+- 30-minute and 60-minute temperature forecasting.
+- FastAPI backend and React dashboard.
+- Prediction history and cooling alert management.
 
-An end-to-end machine learning application that assesses financial transactions, estimates fraud probability, and maintains transaction prediction history.
+**Technologies:** Python · Pandas · NumPy · TensorFlow/Keras · FastAPI · React
 
-<p align="center">
-  <a href="https://github.com/chavansantosh/Store-Fraud-Detection-System">
-    <img src="https://github.com/chavansantosh/Store-Fraud-Detection-System/raw/main/frontend/public/dashboard.png" width="90%" alt="Fraud Detection Dashboard"/>
-  </a>
-</p>
+---
 
-<details open>
-<summary><b>✨ Key Features</b></summary>
-<br>
+### 2. 🎬 Movie Review Sentiment Analysis Using RNN
 
-- Transaction fraud prediction and probability scoring.
-- FastAPI REST API.
-- Interactive React dashboard.
-- Database-backed transaction history.
-- Model evaluation and performance metrics.
-- MLflow, DVC and Docker supporting workflow.
-- Automated backend testing.
+A deep learning project that uses a Recurrent Neural Network (RNN) to classify movie reviews based on sentiment.
 
-</details>
+**Key Features:**
+- Movie review dataset preparation.
+- Text data preprocessing.
+- RNN model development.
+- Model training and evaluation.
 
-**Tech Stack:** Python · Scikit-learn · FastAPI · React · MLflow · Docker · DVC
+**Technologies:** Python · TensorFlow/Keras · RNN · Google Colab
 
-<p>
-  <a href="https://github.com/chavansantosh/Store-Fraud-Detection-System">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-0E75B6?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+[View Repository](https://github.com/chavansantosh/Movie_Review_Sentiment_Analysis)
 
-### ♻️ 2. Waste Wise AI
+---
 
-An AI-powered food waste management project focused on inventory analysis, demand forecasting, expiry risk prediction and waste reduction recommendations.
+### 3. 🛡️ ModelGuard AI — Machine Learning Model Monitoring
 
-**Tech Stack:** Python · Machine Learning · FastAPI · React · SQL
+A machine learning monitoring project focused on identifying data and model performance changes using hotel booking demand data.
 
-<sub>🚧 Project development in progress.</sub>
+**Key Features:**
+- Hotel booking demand dataset analysis.
+- Model performance monitoring.
+- Data drift investigation.
+- Model degradation analysis.
 
-### 🎬 3. Netflix Data Analysis
+**Technologies:** Python · Machine Learning · Data Analysis · MLOps
 
-Exploratory analysis of Netflix content to discover trends, patterns and insights through data visualization.
+---
 
-**Tech Stack:** Python · Pandas · Matplotlib · Seaborn
+### 4. ♻️ Waste Wise AI
 
-### 💻 4. Laptop Data Analysis
+An AI-powered waste management project focused on inventory analysis, demand forecasting, expiry risk prediction and waste reduction recommendations.
 
-Collected, cleaned and analyzed laptop product information to explore specifications and pricing patterns.
+**Status:** Project in development.
 
-**Tech Stack:** Python · Pandas · NumPy · Matplotlib · Seaborn
+**Technologies:** Python · Machine Learning · FastAPI · React · SQL
 
-### 🏠 5. Real Estate Data Analysis
+[View Repository](https://github.com/chavansantosh/WASTE_WISE_AI)
 
-Processed real estate data using data cleaning, location standardization, price conversion and exploratory analysis.
+---
 
-**Tech Stack:** Python · Pandas · EDA
+### 5. 🛍️ Store Fraud Detection System
 
-### 📚 6. Book Data Scraping & Analysis
+An end-to-end machine learning application focused on transaction fraud prediction and monitoring.
 
-Collected book information using web scraping and transformed it into structured data for analysis.
+**Key Features:**
+- Transaction fraud prediction.
+- Fraud probability scoring.
+- FastAPI backend.
+- React dashboard.
+- Transaction prediction history.
 
-**Tech Stack:** Python · Requests · BeautifulSoup · Pandas
+**Technologies:** Python · Scikit-learn · FastAPI · React · MLflow · Docker · DVC
 
-### 📈 7. Market Data Analysis
+[View Repository](https://github.com/chavansantosh/Store-Fraud-Detection-System)
 
-Worked with API-based market data collection and structured data analysis.
+---
 
-**Tech Stack:** Python · Requests · APIs · Pandas
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-## 📂 My Coding Repositories
+## 📂 Other Repositories
 
 <p align="center">
   <a href="https://github.com/chavansantosh/python_daily_task">
@@ -279,70 +189,78 @@ Worked with API-based market data collection and structured data analysis.
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=chavansantosh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chavansantosh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chavansantosh&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=chavansantosh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" alt="GitHub Trophies"/>
+</p>
+
+---
 
 ## 🏆 Certifications
 
-### Cisco Networking Academy
+**Cisco Networking Academy**
+- Data Science Essentials with Python.
+- Introduction to Data Science.
 
-- Introduction to Data Science
-- Data Science Essentials with Python
+**Additional Learning**
+- Introduction to AI — Simplilearn.
+- Pandas — Simplilearn.
 
-### Additional Learning
+---
 
-- Introduction to AI — Simplilearn
-- Pandas — Simplilearn
+## 🎯 Career Interests
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+I'm actively interested in opportunities where I can apply my technical knowledge, analytical thinking and problem-solving skills.
 
-## 🎯 Career Objective
+- Data Analyst
+- Junior Data Analyst
+- Data Scientist
+- Junior Data Scientist
+- Machine Learning Intern
+- AI/ML Intern
+- Python Developer
 
-I am looking for opportunities in **Data Analytics and Data Science** where I can apply my programming, analytical thinking, and statistical knowledge to real-world challenges.
+**Open to:** Full-time opportunities and internships.
 
-My goal is to build meaningful applications, contribute to impactful projects, collaborate with experienced professionals, and continuously grow as a technology professional.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+---
 
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/chavansantosh" target="_blank">
+  <a href="https://github.com/chavansantosh">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/santosh-chavan-986aaa283/" target="_blank">
+  <a href="https://www.linkedin.com/in/santosh-chavan-986aaa283/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://www.kaggle.com/santoshnarayanchavan" target="_blank">
+  <a href="https://www.kaggle.com/santoshnarayanchavan">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
   </a>
-  <a href="mailto:chavansantosh@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:chavansantoshnarayan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-## 🌟 My Philosophy
+---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3500&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Build+Something+Meaningful;Turn+Data+Into+Insights;Learn+Through+Real+Projects;Keep+Improving+Every+Day" alt="Motivational Typing"/>
-</p>
-
-<h3 align="center">
-  "Don't stop when you're tired. Stop when you're proud of what you've built."
-</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/BUILD-0E75B6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LEARN-6A5ACD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SOLVE-008B8B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/REPEAT-333333?style=for-the-badge"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Turn+Data+Into+Insights;Build+Practical+Solutions;Learn+Through+Projects;Keep+Growing+Every+Day" alt="Profile Motto"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E75B6,50:6A5ACD,100:00D9FF&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=65" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E75B6,50:6A5ACD,100:00D9FF&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=65" width="100%" alt="Footer"/>
 </p>
 
-<h3 align="center">⭐ Thanks for visiting my GitHub profile! ⭐</h3>
-
-<h4 align="center">🚀 Build • Analyze • Learn • Improve</h4>
+<h3 align="center">⭐ Build • Analyze • Learn • Improve ⭐</h3>
