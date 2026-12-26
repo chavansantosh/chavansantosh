@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Python+for+Data+Analysis;Exploratory+Data+Analysis;Machine+Learning+%26+Deep+Learning;Building+Practical+Data+Science+Projects" alt="Python, EDA, Machine Learning and Deep Learning"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Python+for+Data+Analysis;Exploratory+Data+Analysis;Machine+Learning+%26+Deep+Learning;Natural+Language+Processing;Building+Practical+Data+Science+Projects" alt="Python, EDA, Machine Learning, Deep Learning and NLP"/>
 </p>
 
 <p align="center">
@@ -20,8 +20,8 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
 | | |
 |---|---|
 | 🎓 **Education** | B.Sc. Mathematics, Statistics & Computer Science, Osmania University |
-| 🧪 **Training** | Practical Data Science training, Naresh IT, Ameerpet, Hyderabad |
-| 🌱 **Currently learning** | SQL and Power BI |
+| 🧪 **Training** | Practical Data Science training (NLP completed), Naresh IT, Ameerpet, Hyderabad |
+| 🌱 **Currently learning** | Transformers, SQL and Power BI |
 | 🎯 **Open to** | Full-time roles and internships |
 | 📍 **Location** | India |
 
@@ -105,7 +105,7 @@ I build **end-to-end machine learning projects**, from data cleaning and EDA to 
   </tr>
   <tr>
     <td><b>🤖 Machine & Deep Learning</b></td>
-    <td><img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/> <img src="https://img.shields.io/badge/ANN-6A5ACD?style=for-the-badge" alt="ANN"/> <img src="https://img.shields.io/badge/RNN-6A5ACD?style=for-the-badge" alt="RNN"/></td>
+    <td><img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/> <img src="https://img.shields.io/badge/ANN-6A5ACD?style=for-the-badge" alt="ANN"/> <img src="https://img.shields.io/badge/RNN-6A5ACD?style=for-the-badge" alt="RNN"/> <img src="https://img.shields.io/badge/NLP-6A5ACD?style=for-the-badge" alt="NLP"/></td>
   </tr>
   <tr>
     <td><b>⚙️ Apps & MLOps</b></td>
